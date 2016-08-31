@@ -6,11 +6,11 @@ The 915MHz Edison Explorer Block allows an Intel Edison to serve as a bridge fro
 
 # Antenna Tuning
 
-The [[antenna_tuning|antennas can be tuned]] to improve RF performance.
+The [[antennas can be tuned|antenna_tuning]] to improve RF performance.
 
 # Known Issues
 
-See [[rev1_error_list|the list of errors]] for descriptions and mitigations. These issues apply to the most recent hardware revision.
+See [[the list of errors|rev1_error_list]] for descriptions and mitigations. These issues apply to the most recent hardware revision.
 
 # Applications
 
