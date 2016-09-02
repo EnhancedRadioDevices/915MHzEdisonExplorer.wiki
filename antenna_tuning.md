@@ -4,6 +4,8 @@ Tuning the antennas is a process of cutting small portions of the antenna off of
 
 Cut half of the last strip off the antenna.
 
+![S11 Plot of 868MHz antenna adjustment](https://www.dropbox.com/s/ye45rsypfp5lol6/Antenna868MHz_S11.jpg?dl=0)
+
 # 915 MHz
 
 Cut the end two strips off the antenna.
