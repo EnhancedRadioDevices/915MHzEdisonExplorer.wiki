@@ -12,4 +12,7 @@ Cut half of the last strip off the antenna.
 
 Cut the end two strips off the antenna.
 
+![S11 Plot of 915MHz antenna adjustment](https://dl.dropboxusercontent.com/s/8l51sps278cdu25/Antenna915MHz_S11.jpg?dl=0)
+
+![Photo of antenna with 915MHz adjustment made](https://dl.dropboxusercontent.com/s/1nsorehjusxean3/Antenna915MHz_cuts.jpg?dl=0)
 
