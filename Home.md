@@ -10,7 +10,11 @@ The [[antennas can be tuned|antenna_tuning]] to improve RF performance.
 
 # Known Issues
 
-See [[the list of errors|rev1_error_list]] for descriptions and mitigations. These issues apply to the most recent hardware revision.
+See [[the list of errors|rev1_error_list]] for descriptions and mitigations. These issues apply to the pre-production prototype hardware revision.
+
+# Usage
+
+[[Serial Over USB with the Explorer Board]]
 
 # Applications
 
