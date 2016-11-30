@@ -31,6 +31,8 @@ The Explorer board can be powered from a 3.7V LiPo battery or from USB. You can 
 
 Lithium batteries can be dangerous. If you puncture them, charge them incorrectly, or get them too hot then they may explode. Please be careful with how you store and connect any batteries that you connect to the Explorer.
 
+If you're going to carry around the Explorer board with a battery, please use a hard-sided case that gives enough air-flow to the battery.
+
 The battery port is a 2mm JST connector. These connectors fasten securely, to keep the battery from disconnecting if the unit is exposed to vibration. This does mean that it can be difficult to disconnect the battery on purpose. Please don’t pull on the wires themselves, as this can pull the wires out of the connector housing itself. Instead, pull on the plastic JST connector that the wires are inserted into. If you’re having trouble, try slowly wiggling the connector out of the port.
 
 ## USB OTG
