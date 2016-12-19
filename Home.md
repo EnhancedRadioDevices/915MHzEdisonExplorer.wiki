@@ -27,6 +27,15 @@ The bottom of the Explorer board is where the Edison is connected.
 
 The Explorer board can be powered from a 3.7V LiPo battery or from USB. You can use either power source, or both. The board also has a battery charger, so if you connect both battery and USB, the battery will be charged automatically. There's a charge LED to indicate when the battery is charging. When the LED goes out, your battery is fully charged.
 
+### Current Draw
+
+The total current draw of the Explorer Board + Edison will depend heavily on usage. Below you will find some rough current measurements in different scenarios. All of these measurements were made with a 3.7V LiPo battery used for power, with WiFi on.
+
+- Peak Boot Current: 200mA
+- Idle Current: 75mA
+- 900MHz Rx Current: 90mA
+- 900MHz Tx Current: 110mA
+
 ### BATTERY WARNING
 
 Lithium batteries can be dangerous. If you puncture them, charge them incorrectly, or get them too hot then they may explode. Please be careful with how you store and connect any batteries that you connect to the Explorer.
