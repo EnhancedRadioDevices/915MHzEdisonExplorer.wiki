@@ -4,7 +4,7 @@ Tuning the antennas is a process of cutting small portions of the antenna off of
 
 No cuts are required to optimize the antenna for 868MHz. 
 
-![S11 Plot of 868MHz antenna adjustment](https://https://dl.dropboxusercontent.com/s/8znuxlybepju26n/nocut.jpg?dl=0)
+![S11 Plot of 868MHz antenna adjustment](https://dl.dropboxusercontent.com/s/8znuxlybepju26n/nocut.jpg?dl=0)
 
 # 915 MHz
 
