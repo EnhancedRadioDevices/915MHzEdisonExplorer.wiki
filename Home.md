@@ -50,6 +50,12 @@ The Intel Edison supports a USB On-The-Go interface. You can connect it to other
 
 To connect an external device (like a thumb drive) to the USB OTG port, you'll have to provide external power to the device. This is easy with the Explorer board. Connect your USB device (e.g. thumb drive) to the OTG port. Then connect a 5V USB supply (like a computer, external 5V battery, or wall wart) to the USB UART port. The USB UART port will feed power to the USB-OTG port.
 
+### USB OTG flakiness
+
+There's an error on the beta board that may cause USB OTG to sporadically stop functioning. The stopgap fix for this is to cut a trace on the PCB.
+
+![Single Cut to Fix OTG flakiness](https://dl.dropboxusercontent.com/s/2ty468z4lorkfuv/EdisonBlock_915MHz_OTGTraceCut.jpg?dl=0)
+
 ## USB UART
 
 The USB UART port connects to the Intel Edison's serial terminal. This allows you to get a shell on the Edison to write whatever software or execute whatever commands you want.
