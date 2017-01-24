@@ -56,6 +56,8 @@ There's an error on the beta board that may cause USB OTG to sporadically stop f
 
 ![Single Cut to Fix OTG flakiness](https://dl.dropboxusercontent.com/s/2ty468z4lorkfuv/EdisonBlock_915MHz_OTGTraceCut.jpg?dl=0)
 
+Note that the trace to be cut is quite small, and this is best done with a microscope and an xActo knife. If you have one of the Explorer beta boards, you can ship it back to us and we'll do the cut for you. If you'd like this, please email us at sales@enhancedradio.com prior to shipment so we can arrange it.
+
 ## USB UART
 
 The USB UART port connects to the Intel Edison's serial terminal. This allows you to get a shell on the Edison to write whatever software or execute whatever commands you want.
