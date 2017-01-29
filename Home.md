@@ -92,6 +92,8 @@ https://github.com/EnhancedRadioDevices/rfcat
 
 The [[antennas can be tuned|antenna_tuning]] to improve RF performance.
 
+The Explorer board also has a UMCC jack on it for an external antenna. If you get a 868MHz/915MHz antenna with UMCC adapter cable, you can probably improve range significantly.
+
 # Applications
 
 For use with Z-wave, 6LowPan, etc.
