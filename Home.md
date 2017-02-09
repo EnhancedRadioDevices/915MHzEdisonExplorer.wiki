@@ -64,6 +64,14 @@ The USB UART port connects to the Intel Edison's serial terminal. This allows yo
 
 See [[Serial Over USB with the Explorer Board]] for more.
 
+## Dimensions
+
+Metric: 5.4cm x 3cm x 0.8cm
+ 
+SAE: 2.2" x 1.2" x 0.4"
+
+(LxWxH)
+
 # Using the Board
 
 While you can use the board on it's own as a radio without an Intel Edison, the Edison adds a lot of control and flexibility. Therefore, we recommend that you get started by putting an Edison on the board and installing linux on it.
