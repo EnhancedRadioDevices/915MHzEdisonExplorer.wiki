@@ -17,7 +17,11 @@ The CC1110 communicates with the Intel Edison over the SPI interface. We have se
 CC1110 firmware (default): https://github.com/EnhancedRadioDevices/subg_rfspy
 Edison Library: https://github.com/EnhancedRadioDevices/915MHzEdisonExplorer_SW
 
-The radio has an integrated on-board antenna that's optimized for 868/915MHz. There's also a UMCC connector if you want to attach an external antenna.
+The radio has an integrated on-board antenna that's optimized for 868/915MHz. 
+
+### External Antennas
+
+The Explorer Boards also have UMCC connectors if you want to attach an external antenna. Please note that there is less filtering on the UMCC port than there is for the on-board antenna. If you use an external antenna, you will have to also add your own Low Pass Filters.
 
 ## Intel Edison Connector
 
@@ -50,7 +54,9 @@ The Intel Edison supports a USB On-The-Go interface. You can connect it to other
 
 To connect an external device (like a thumb drive) to the USB OTG port, you'll have to provide external power to the device. This is easy with the Explorer board. Connect your USB device (e.g. thumb drive) to the OTG port. Then connect a 5V USB supply (like a computer, external 5V battery, or wall wart) to the USB UART port. The USB UART port will feed power to the USB-OTG port.
 
-### USB OTG flakiness
+### USB OTG Issue on Beta board
+
+NOTE: If your board says v1.2 or later on it, this section doesn't apply to you and OTG should work fine by default.
 
 There's an error on the beta board that may cause USB OTG to sporadically stop functioning. The stopgap fix for this is to cut a trace on the PCB.
 
